@@ -1,0 +1,20 @@
+{
+  "arcana": 10,
+  "patternB": 58472,
+  "patternC": 27864,
+  "patternD": 56145,
+  "patternE": 32524,
+  "scale": 1451,
+  "notePattern": [
+    10,
+    1,
+    11,
+    6,
+    3,
+    4,
+    8,
+    10
+    ],
+  "bpm": 174,
+  "wish": 3
+}
